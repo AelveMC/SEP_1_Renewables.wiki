@@ -2,11 +2,9 @@ First in the Survival Enhancement Project series.
 Your average world may be vast, but many of the resources are still limited. Some common resources are technically unlimited but getting them in any significant quantities is unnecessarily challenging.  
 This datapack aims to change that.
 
-| <!-- -->    | <!-- -->    |
-|-------------|-------------|
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" width="30"/>         | Bar         |
-
+<p vertical-align: text-top>
 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" width="30"/> TEST
+<p/>
 
 Ancient Debris
 Banner Patterns
