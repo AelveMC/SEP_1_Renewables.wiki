@@ -4,7 +4,7 @@ This datapack aims to change that.
 
 | <!-- -->    | <!-- -->    |
 |-------------|-------------|
-| Foo         | Bar         |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" width="30"/>         | Bar         |
 
 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" width="30"/> TEST
 
