@@ -3,7 +3,7 @@ Your average world may be vast, but many of the resources are still limited. Som
 This datapack aims to change that.
 
 
-<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" align="bottom" width="30"/> TEST  
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Gold_Ingot_JE4_BE2.png" alt="drawing" align="bottom" width="20"/> TEST  
 
 Ancient Debris
 Banner Patterns
