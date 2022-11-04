@@ -64,22 +64,22 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Diamond_Ore_JE5_BE5.png" width="50"/> | Ores: Overworld |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Red Sand |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/36/Red_Sand_JE3_BE2.png" width="50"/> | Red Sand |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Sand |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/71/Sand_JE5_BE3.png" width="50"/> | Sand |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Scute |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/cc/Scute_JE1_BE1.png" width="50"/> | Scute |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Small Dripleaf |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/28/Small_Dripleaf_JE3.png" width="50"/> | Small Dripleaf |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Soul Sand |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6d/Soul_Sand_JE2_BE2.png" width="50"/> | Soul Sand |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Soul Soil |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a9/Soul_Soil_JE1_BE1.png" width="50"/> | Soul Soil |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Spore Blossom |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Spore_Blossom_JE1_(facing_NWU).png" width="50"/> | Spore Blossom |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Tall Grass |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/53/Tall_Grass_JE4.png" width="50"/> | Tall Grass |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Tuff |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/99/Tuff.png" width="50"/> | Tuff |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Wet Sponge |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/70/Wet_Sponge_JE2_BE2.png" width="50"/> | Wet Sponge |
