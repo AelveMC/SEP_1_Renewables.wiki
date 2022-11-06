@@ -5,9 +5,16 @@ Many of the banner patterns share symbols with the Chiseled blocks. New crafting
 </p>
 
 Patterns are as follows:
-- Chiseled Sandstone → ‘Creeper Charge’ Pattern
-- Chiseled Stone Bricks → ‘Globe’ Pattern
-- Chiseled Deepslate → ‘Thing’ Pattern
-- Chiseled Nether Bricks → ‘Skull Charge’ Pattern
-- Chiseled Quartz Block → ‘Flower Charge’ Pattern
-- Chiseled Polished Blackstone → ‘Snout’ Pattern
+- Chiseled Sandstone → 'Creeper Charge' Pattern
+- Chiseled Stone Bricks → 'Globe' Pattern
+- Chiseled Deepslate → 'Thing' Pattern
+- Chiseled Nether Bricks → 'Skull Charge' Pattern
+- Chiseled Quartz Block → 'Flower Charge' Pattern
+- Chiseled Polished Blackstone → 'Snout' Pattern
+
+***
+
+Additionally, as this diminishes the value of the Master Cartographer trade ('Globe' pattern), a new trade has been added.  
+Maps to Ancient Cities can now be bought.
+
+Loot tables for the 'Snout' pattern are unchanged.
