@@ -1,6 +1,6 @@
 Piglins Brutes are stronger, angrier versions of their Piglin brethren. These Brutes guard the loot the Piglins bring back to their strongholds. Now Piglins can be converted into a Brute through a specific process of betrayal.
 
-A player may betray a Piglin by first directly throwing it a couple of gifts: a regulat golden apple, and a golden axe. Then buff it with a splash/lingering potion of strength II. Finally, the player damages the Piglin.
+A player may betray a Piglin by first directly throwing it a couple of gifts: a regular golden apple, and a golden axe. Then, buff it with a splash/lingering potion of strength II. Finally, the player damages the Piglin.
 
 As a guardian of loot, Brutes carry a share of the treasure with them. If killed by player, they now drop a modified generic Bastion Remnant chest loot table. Consists of:  
 - 1x Golden Axe(12%),
