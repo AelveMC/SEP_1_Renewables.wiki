@@ -1,1 +1,8 @@
-.
+Adds a new crafting recipe in addition to the existing Villager trade.
+
+<p align="center">
+<img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/bell.png" alt="Bell Image">
+</p>
+
+The recipe is based off the structure of the bell when placed on the ground.  
+The vertical arms of the bell are iron, note block is used for the noise, and gold for the visual color.
