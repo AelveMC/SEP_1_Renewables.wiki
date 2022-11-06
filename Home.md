@@ -8,25 +8,25 @@ This datapack aims to change that.
 | --- | --- |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Ancient_Debris_JE1_BE1.png" width="50"/> | [Ancient Debris](https://github.com/AelveMC/SEP_1_Renewables/wiki/Ancient-Debris) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | Banner Patterns |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | [Banner Patterns](https://github.com/AelveMC/SEP_1_Renewables/wiki/Banner-Patterns) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/44/Bell_BE1.png" width="50"/> | Bell |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/44/Bell_BE1.png" width="50"/> | [Bell](https://github.com/AelveMC/SEP_1_Renewables/wiki/Bell) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4f/Blackstone_JE3_BE2.png" width="50"/> | Blackstone |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4f/Blackstone_JE3_BE2.png" width="50"/> | [Blackstone](https://github.com/AelveMC/SEP_1_Renewables/wiki/Blackstone) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/56/Calcite_JE4_BE1.png" width="50"/> | Calcite |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/56/Calcite_JE4_BE1.png" width="50"/> | [Calcite](https://github.com/AelveMC/SEP_1_Renewables/wiki/Calcite) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e5/Cobbled_Deepslate.png" width="50"/> | Cobbled Deepslate |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e5/Cobbled_Deepslate.png" width="50"/> | [Cobbled Deepslate](https://github.com/AelveMC/SEP_1_Renewables/wiki/Cobbled-Deepslate) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/98/Cobweb_JE5.png" width="50"/> | Cobweb |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/98/Cobweb_JE5.png" width="50"/> | [Cobweb](https://github.com/AelveMC/SEP_1_Renewables/wiki/Cobweb) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/ff/Fire_Coral_Block_JE2_BE1.png" width="50"/> | Coral Blocks |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/ff/Fire_Coral_Block_JE2_BE1.png" width="50"/> | [Coral Blocks] (https://github.com/AelveMC/SEP_1_Renewables/wiki/Coral-Blocks) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7f/Crying_Obsidian_JE1_BE1.png" width="50"/> | Crying Obsidian |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7f/Crying_Obsidian_JE1_BE1.png" width="50"/> | [Crying Obsidian](https://github.com/AelveMC/SEP_1_Renewables/wiki/Crying-Obsidian) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4a/Dead_Bush_JEUNK_BEUNK.png" width="50"/> | Dead Bush |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4a/Dead_Bush_JEUNK_BEUNK.png" width="50"/> | [Dead Bush](https://github.com/AelveMC/SEP_1_Renewables/wiki/Dead-Bush) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6a/Dirt_Path_JE4_BE3.png" width="50"/> | Dirt Path |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6a/Dirt_Path_JE4_BE3.png" width="50"/> | [Dirt Path](https://github.com/AelveMC/SEP_1_Renewables/wiki/Dirt-Path) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/08/Disc_Fragment_5_JE1.png" width="50"/> | Disc Fragment / Music Discs |
 | | |
