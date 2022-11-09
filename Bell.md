@@ -1,4 +1,4 @@
-Adds a new crafting recipe in addition to the existing Villager trade.
+Adds a new crafting recipe in addition to the existing Villager trade. For a simple redstone interacting block, it makes no sense to not have a crafting recipe.
 
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/bell.png" alt="Bell Image">
