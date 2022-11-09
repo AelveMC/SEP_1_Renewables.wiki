@@ -1,4 +1,4 @@
-Lightning does direct damage to entinties, along with any fire it generates. What if lightning did 'damage' to plants too?  
+Lightning does direct damage to entities, along with any fire it generates. What if lightning did 'damage' to plants too?  
 Any lightning strike that can be seen by a player (up to 256 blocks) will kill nearby plants.  
 
 These include:
