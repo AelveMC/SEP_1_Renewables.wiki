@@ -1,4 +1,5 @@
-Adds new crafting recipe.
+Adds new crafting recipe.  
+Can use any combination of coral and coral fans to craft the block of the same type.
 
 <p align="center">
 <img src="" alt="Coral Block Image">
