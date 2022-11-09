@@ -1,4 +1,4 @@
-Many of the banner patterns share symbols with the Chiseled blocks. New crafting recipes have been added that take inspiration from the process of 'stone rubbing'.
+Many of the banner patterns share symbols with the Chiseled blocks. New crafting recipes have been added that take inspiration from the IRL process of 'stone rubbing'.
 
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/banner_pattern.png" alt="Banner Pattern Image">
