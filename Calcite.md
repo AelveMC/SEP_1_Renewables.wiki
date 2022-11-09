@@ -1,7 +1,7 @@
 Adds a new crafting recipe and a new furnace recipe for calcite.
 
 ***
-Dripstone (read: limestone) contains calcite.
+Dripstone (read: limestone) contains calcite. Should be able to directly convert it.
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/calcite_craft.png" alt="Calcite Craft Image">
 </p>
