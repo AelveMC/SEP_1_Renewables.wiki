@@ -1,4 +1,4 @@
-Adds a new crafting recipe in addition to the existing Villager trade.
+Adds a new crafting recipe in addition to the existing Villager trade.  
 Use iron, gold, and a noteblock to get a bell.
 
 <p align="center">
