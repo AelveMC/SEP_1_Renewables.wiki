@@ -1,4 +1,4 @@
-Adds a new crafting recipe.
+Adds a new crafting recipe as alternative to existing exit End portal generated blocks.
 
 Convert Cobblestone to End Stone through Popped Chorus Fruit
 <p align="center">
