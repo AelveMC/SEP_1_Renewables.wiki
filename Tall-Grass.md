@@ -1,1 +1,1 @@
-.
+Drops itself when Silk Touch enchanted tool used to break it.
