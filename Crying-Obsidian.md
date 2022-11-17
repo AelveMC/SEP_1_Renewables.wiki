@@ -6,3 +6,7 @@ Use ghast tears and obsidian to get crying obsidian.
 </p>
 
 Obvious parallels between tears and a crying block.
+
+***
+
+Piglin Brutes also now drop Crying Obsidian. See [Ancient Debris](https://github.com/AelveMC/SEP_1_Renewables/wiki/Ancient-Debris).
