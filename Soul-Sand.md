@@ -1,5 +1,6 @@
 Added crafting recipe in addition to Piglin trades.
 
+Requires Sand, Sculk, and Soul Sand.
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/soul_sand.png" alt="Soul Sand Image">
 </p>
