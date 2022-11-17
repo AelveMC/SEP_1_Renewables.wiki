@@ -1,6 +1,6 @@
 Added crafting recipe.
 
-Use Gravel an Soul Sand to get Soul Soil.
+Use Gravel and Soul Sand to get Soul Soil.
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/soul_soil.png" alt="Soul Soil Image">
 </p>
