@@ -1,4 +1,4 @@
-Like other plants, Small Dripleaf should generate when using Bonemeal.
+Most plants can be generated using bone meal.
 
-Clay can now be Bonemealed to generate Small Dripleaf in the nearby area. 
-Note: that the side of the Clay for the Bonemeal must be underwater (The top can be exposed to air, but the Player won't be able to Bonemeal the top, only the sides), and will only generate if Player uses the Bonemeal.
+Added this ability for Small Dripleaf, but it is exclusive to Lush Caves biome. Bone meal Clay blocks at water level or one above water level to generate a random amount of Small Dripleaf in general area.
+**Note**: that this only works when done by a Player.
