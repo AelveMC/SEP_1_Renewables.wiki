@@ -6,4 +6,4 @@ Requires Sand, Sculk, and Soul Sand.
 </p>
 
 This is essentially undoing the process of removing the souls from Soul Sand added in [Sand](https://github.com/AelveMC/SEP_1_Renewables/wiki/Sand).  
-Crafting recipe moves the souls from the Sculk back into Sand. Requires an existing piece of Soul Sand to kickstart process.
+Recipe moves the souls from the Sculk back into Sand. Requires an existing piece of Soul Sand to kickstart process and to limit production until Player explores the Nether or an Ancient City.
