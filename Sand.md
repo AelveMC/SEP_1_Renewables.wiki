@@ -1,4 +1,4 @@
-Added two new ways of getting Sand; Husk loot and converting Soul Sand.
+Added two new ways of getting Sand; Husk loot and converting Soul Sand. This is in addition to the existing Wandering Trader trades.
 
 ***
 
