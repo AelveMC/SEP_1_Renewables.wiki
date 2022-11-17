@@ -1,3 +1,1 @@
 Ender Dragon simply drops a dragon head when killed. This may be over the void when using ranged attacks, so a close combat approach is advised when the dragon's health is low to guarantee the loot survives.
-
-This process is inconsistent with other mobs, which require a charged creeper. The dragon is too difficult to hit with a charged creeper (let alone kill) which would make this renewable item impractical for most players.
