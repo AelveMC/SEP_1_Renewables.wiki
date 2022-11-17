@@ -1,5 +1,5 @@
 Adds new crafting recipe.  
-Use string and slime balls to get a cobweb.
+Use String and Slime Balls to get a Cobweb.
 
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/cobweb.png" alt="Cobweb Image">
