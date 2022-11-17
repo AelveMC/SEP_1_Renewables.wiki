@@ -1,6 +1,6 @@
-Adds new furnace recipe for cobbled deepslate.
+Adds new furnace recipe.
 
-Use mud to get cobbled deepslate.
+Use Mud to get Cobbled Deepslate.
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/cobbled_deepslate.png" alt="Cobble Deepslate Image">
 </p>
