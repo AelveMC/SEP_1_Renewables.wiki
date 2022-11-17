@@ -9,12 +9,12 @@ Can also convert between regular ores and Deepslate ores.
 
 
 <p align="center">
-<img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/ore-deepslate-to-stone.png" alt="Ore Deepslate Image">
+<img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/ore_deepslate_to_stone.png" alt="Ore Deepslate Image">
 </p>
 
 
 <p align="center">
-<img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/ore-stone-to-deepslate.png" alt="Ore Stone Image">
+<img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/ore_stone_to_deepslate.png" alt="Ore Stone Image">
 </p>
 
 
