@@ -1,1 +1,11 @@
-.
+Added two new ways of getting Sand; Husk loot and converting Soul Sand.
+
+***
+
+Husks are dried out versions of Zombies that don't burn in sunlight. Added that when Zombies take non-lethal sun damage they are converted to Husks.  
+Husks now drop sand. Looting enchantment increases the amount.
+
+***
+
+Sculk Catalysts absorb death/xp and convert it into Sculk. Added that Soul Sand placed on a Catalyst absorbs the souls inside (worth exactly 1xp) and leaves normal sand behind.  
+Note: that this only works when placed by a Player.
