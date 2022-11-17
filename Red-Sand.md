@@ -1,4 +1,4 @@
-Added new crafting recipe and changed Husk loot table.
+Added new crafting recipe and changed Husk loot table. This is in addition to the existing Wandering Trader trades.
 
 ***
 
