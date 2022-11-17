@@ -1,4 +1,4 @@
-Added crafting recipe in addition to Piglin trades.
+Added crafting recipe in addition to existing Piglin trades.
 
 Requires Sand, Sculk, and Soul Sand.
 <p align="center">
