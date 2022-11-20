@@ -1,1 +1,1 @@
-Shears now drop the large fern itself, rather than the two regular ferns.
+Shears now drop the Large Fern itself, rather than the two regular Ferns.
