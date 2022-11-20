@@ -1,1 +1,1 @@
-Drops itself when Silk Touch enchanted tool used to break it.
+Shears now drop the large fern itself, rather than the two regular ferns.
