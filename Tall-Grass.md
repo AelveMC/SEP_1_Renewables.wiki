@@ -1,1 +1,1 @@
-Drops itself when Silk Touch enchanted tool used to break it.
+Shears now drop the Tall Grass itself, rather than the two regular Grass.
