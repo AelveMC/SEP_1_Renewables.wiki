@@ -4,7 +4,7 @@ Added two new ways of getting Sand; Husk loot and converting Soul Sand. This is 
 
 Husks are dried out versions of Zombies that don't burn in sunlight. Added that when Zombies take non-lethal sun damage they are converted to Husks.  
 
-Husks now drop sand. Drops regardless of the cause of death. 
+Husks now drop sand. Drops regardless of the cause of death.  
 Normally drops between 0-8 Sand, and Looting enchantment increases the amount per level. With Looting, an extra 0-4 Sand is dropped per level.
 
 ***
