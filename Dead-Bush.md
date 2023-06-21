@@ -8,6 +8,7 @@ These include:
 - azure_bluet
 - birch_sapling
 - blue_orchid
+- cherry_sapling
 - cornflower
 - dandelion
 - dark_oak_sapling
@@ -22,13 +23,14 @@ These include:
 - oxeye_daisy
 - peony
 - pink_tulip
+- pitcher_plant
 - poppy
 - red_tulip
 - rose_bush
 - spruce_sapling
 - sunflower
+- torchflower
 - white_tulip
-
 
 
 
