@@ -80,6 +80,8 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Suspicious_Gravel_BE1_%28dusted_0%29.png" width="50"/> | [Suspicious Gravel](https://github.com/AelveMC/SEP_1_Renewables/wiki/Suspicious-Gravel) |
 | | |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d9/Suspicious_Sand_%28dusted_0%29_JE1_BE1.png" width="50"/> | [Suspicious Sand](https://github.com/AelveMC/SEP_1_Renewables/wiki/Suspicious-Sand) |
+| | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/53/Tall_Grass_JE4.png" width="50"/> | [Tall Grass](https://github.com/AelveMC/SEP_1_Renewables/wiki/Tall-Grass) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/99/Tuff.png" width="50"/> | [Tuff](https://github.com/AelveMC/SEP_1_Renewables/wiki/Tuff) |
