@@ -8,7 +8,7 @@ This datapack aims to change that.
 | --- | --- |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Ancient_Debris_JE1_BE1.png" width="50"/> | [Ancient Debris](https://github.com/AelveMC/SEP_1_Renewables/wiki/Ancient-Debris) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9d/Sentry_Armor_Trim_Smithing_Template_JE2_BE2.png" width="50"/> | [Armor Trim](https://github.com/AelveMC/SEP_1_Renewables/wiki/Armor-Trims) |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9d/Sentry_Armor_Trim_Smithing_Template_JE2_BE2.png" width="50"/> | [Armor Trims](https://github.com/AelveMC/SEP_1_Renewables/wiki/Armor-Trims) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Banner_Pattern_JE1_BE1.png" width="50"/> | [Banner Patterns](https://github.com/AelveMC/SEP_1_Renewables/wiki/Banner-Patterns) |
 | | |
