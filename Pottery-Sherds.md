@@ -1,0 +1,2 @@
+Normally the only way to get pottery sherds is a random chance drop from naturally generated suspicious blocks, which are not renewable.  
+Now, a random sherd can be traded for with a Master-level masons.
