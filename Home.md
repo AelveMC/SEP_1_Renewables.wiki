@@ -68,6 +68,8 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/29/Diamond_Ore_JE5_BE5.png" width="50"/> | [Ores: Overworld](https://github.com/AelveMC/SEP_1_Renewables/wiki/Ores:-Overworld) |
 | | |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c8/Angler_Pottery_Sherd_JE1_BE1.png" width="50"/> | [Pottery Sherds](https://github.com/AelveMC/SEP_1_Renewables/wiki/Pottery-Sherds) |
+| | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/36/Red_Sand_JE3_BE2.png" width="50"/> | [Red Sand](https://github.com/AelveMC/SEP_1_Renewables/wiki/Red-Sand) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/71/Sand_JE5_BE3.png" width="50"/> | [Sand](https://github.com/AelveMC/SEP_1_Renewables/wiki/Sand) |
