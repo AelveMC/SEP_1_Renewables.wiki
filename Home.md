@@ -58,6 +58,8 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Lily_Pad_(item)_JE4.png" width="50"/> | [Lily Pad](https://github.com/AelveMC/SEP_1_Renewables/wiki/Lily-Pad) |
 | | |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c2/Netherite_Upgrade_Smithing_Template_JE1_BE1.png" width="50"/> | [Netherite Upgrade](https://github.com/AelveMC/SEP_1_Renewables/wiki/Netherite-Upgrade) |
+| | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/02/Netherrack_JE4_BE2.png" width="50"/> | [Netherrack](https://github.com/AelveMC/SEP_1_Renewables/wiki/Netherrack) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/62/Nether_Gold_Ore_JE2_BE1.png" width="50"/> | [Ore: Nether Gold](https://github.com/AelveMC/SEP_1_Renewables/wiki/Ore:-Nether-Gold) |
