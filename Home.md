@@ -78,7 +78,7 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8a/Spore_Blossom_JE1_(facing_NWU).png" width="50"/> | [Spore Blossom](https://github.com/AelveMC/SEP_1_Renewables/wiki/Spore-Blossom) |
 | | |
-| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Suspicious_Gravel_BE1_dusted_0.png" width="50"/> | [Suspicious Gravel](https://github.com/AelveMC/SEP_1_Renewables/wiki/Suspicious-Gravel) |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Suspicious_Gravel_BE1_%28dusted_0%29.png" width="50"/> | [Suspicious Gravel](https://github.com/AelveMC/SEP_1_Renewables/wiki/Suspicious-Gravel) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/53/Tall_Grass_JE4.png" width="50"/> | [Tall Grass](https://github.com/AelveMC/SEP_1_Renewables/wiki/Tall-Grass) |
 | | |
