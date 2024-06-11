@@ -2,7 +2,7 @@ Modified existing crafting recipes for two reasons:
 1. Using diamonds on a consumable resource that is likely to either be lost or run out of durability is too harsh.
 2. Adds a resource sink for copper instead.  
 
-Use paper, charcoal, and a chiseled block to get a pattern.
+Recipe is the same as vanilla, except with copper:
 <p align="center">
 <img src="https://github.com/AelveMC/SEP_1_Renewables/blob/master/src/armor_trim.png" alt="Armor Trim Image">
 </p>
