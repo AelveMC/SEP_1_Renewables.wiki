@@ -12,6 +12,8 @@ Patterns are as follows:
 - Chiseled Nether Bricks → 'Skull Charge' Pattern
 - Chiseled Quartz Block → 'Flower Charge' Pattern
 - Chiseled Polished Blackstone → 'Snout' Pattern
+- Chiseled Tuff → 'Flow' Pattern
+- Chiseled Tuff Bricks → 'Guster' Pattern
 
 ***
 
