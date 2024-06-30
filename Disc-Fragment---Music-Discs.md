@@ -8,8 +8,8 @@ This requires you to have at least one existing disc to copy from which keeps th
 
 Disk fragments are no longer exclusive to Ancient Cities. Instead of Ancient City loot dropping fragments, the Otherside disc itself can be found.  
 Fragments are now obtainable by dismantling music discs.
-- Otherside, Relic, '5', and Pigstep all drop 7 fragments. These discs give higher output due to being more challenging to obtain.
-- All others drop 1 fragment.
+- All the discs except those that drop from creepers dismantle into 7 shards.
+- Creeper discs dismantle into 1 shard.
 
 
 
