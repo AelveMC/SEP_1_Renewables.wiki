@@ -42,6 +42,8 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/55/Enchanted_Book.gif" width="50"/> | [Enchanted Book: Swift Sneak](https://github.com/AelveMC/SEP_1_Renewables/wiki/Enchanted-Book:-Swift-Sneak) |
 | | |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/55/Enchanted_Book.gif" width="50"/> | [Enchanted Book: Wind Burst](https://github.com/AelveMC/SEP_1_Renewables/wiki/Enchanted-Book:-Wind-Burst) |
+| | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ed/Enchanted_Golden_Apple_JE2_BE2.gif" width="50"/> | [Enchanted Golden Apple](https://github.com/AelveMC/SEP_1_Renewables/wiki/Enchanted-Golden-Apple) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/43/End_Stone_JE3_BE2.png" width="50"/> | [Endstone](https://github.com/AelveMC/SEP_1_Renewables/wiki/Endstone) |
