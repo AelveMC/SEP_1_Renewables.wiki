@@ -54,6 +54,8 @@ This datapack aims to change that.
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9b/Heart_of_the_Sea_JE1_BE2.png" width="50"/> | [Heart of the Sea](https://github.com/AelveMC/SEP_1_Renewables/wiki/Heart-of-the-Sea) |
 | | |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f7/Heavy_Core.png" width="50"/> | [Heavy Core](https://github.com/AelveMC/SEP_1_Renewables/wiki/Heavy-Core) |
+| | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0c/Diamond_Horse_Armor_(item)_JE1_BE1.png" width="50"/> | [Horse Armor](https://github.com/AelveMC/SEP_1_Renewables/wiki/Horse-Armor) |
 | | |
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/74/Large_Fern_JE4.png" width="50"/> | [Large Fern](https://github.com/AelveMC/SEP_1_Renewables/wiki/Large-Fern) |
